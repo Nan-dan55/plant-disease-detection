@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+myenv_3_10/
+venv/
+.venv/
+.streamlit/
+tensorflow_datasets/
+logs/
+
